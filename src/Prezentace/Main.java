@@ -18,7 +18,7 @@ public class Main  {
                     .build();
 
             Gladiator roman = new Gladiator.Builder()
-                    .setName("Roman")
+                    .setName("Gladiator")
                     .setMinDamage(2)
                     .setMaxDamage(6)
                     .setDefense(3)
