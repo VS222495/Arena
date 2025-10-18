@@ -40,10 +40,10 @@ public class Logika {
 
 
     private String printHP(int hp) {
-        StringBuilder sb = new StringBuilder();
+        String hearts = "";
         for (int i = 0; i < hp; i++) {
-            sb.append("❤️");
+            hearts += "❤️";
         }
-        return sb.toString();
+        return hearts;
     }
 }
