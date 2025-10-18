@@ -24,7 +24,7 @@ public class Main  {
                     .setDefense(3)
                     .setHealth(8)
                     .setAge(30)
-                    .setFrom("Řím")
+                    .setFrom("Atheny")
                     .build();
 
         System.out.println(spartan);
